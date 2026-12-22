@@ -15,7 +15,7 @@ import sys
 from pathlib import Path
 
 # The mosquito's one line. Plain UTF-8, no trailing spaces.
-LINE = "At 3:12 by the cracked window screen, I skipped your ankle and signed your forehead."
+LINE = "3:47 a.m. over the laundry chair, I bit the one toe sticking out of your blanket, twice."
 
 # This gate is tight: a single line of 1..100 characters.
 MIN_CHARS = 1
