@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Mosquito That Found You at 3 A.M.: One Line - version 2 (forehead-signature).
+"""The Mosquito That Found You at 3 A.M.: One Line - version 3 (one-toe).
 
 Writes exactly one line to entry.txt in the output directory
 ($MAKEFUN_OUTPUT_DIR, default /output) and prints it. The gate
@@ -9,7 +9,7 @@ allows 1 to 100 characters of UTF-8 text on a single line.
 import os
 import sys
 
-LINE = 'At 3:12 by the cracked window screen, I skipped your ankle and signed your forehead.'
+LINE = '3:47 a.m. over the laundry chair, I bit the one toe sticking out of your blanket, twice.'
 
 MAX_CHARS = 100
 
